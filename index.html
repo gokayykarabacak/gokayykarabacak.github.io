@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gökay [Soyadı]</title>
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header><nav><a href="index.html" aria-current="page">about</a><a href="research.html">research</a><a href="thesis.html">thesis</a><a href="teaching.html">teaching</a></nav></header>
+<main>
+<h1>Gökay [Soyadı]</h1>
+<div class="about">
+  <div class="text">
+    <p>I am a research assistant in the Department of Mathematics at Kırklareli University, Türkiye, where I am also pursuing my PhD under the supervision of Assoc. Prof. Sinem Şimşek Mengi.</p>
+    <p>My research is in numerical linear algebra, in particular the computation and minimization of the &epsilon;-pseudospectral abscissa for large-scale matrix polynomial eigenvalue problems.</p>
+  </div>
+  <!-- Fotoğraf: assets/photo.jpg dosyasını ekleyip aşağıdaki div'i şu satırla değiştirin:
+       <img class="photo" src="assets/photo.jpg" alt="Portrait of Gökay [Soyadı]"> -->
+  <div class="photo placeholder">photo</div>
+</div>
+<figure class="demo">
+  <h2>How far can eigenvalues drift?</h2>
+  <p>Perturb the coefficients of a quadratic eigenvalue problem by at most &epsilon; and the eigenvalues (dots) spread into the shaded region. Its rightmost point gives the pseudospectral abscissa &alpha;<sub>&epsilon;</sub>. Once it crosses the imaginary axis, stability is no longer guaranteed. Move the slider.</p>
+  <canvas id="ps" role="img" aria-label="Pseudospectrum of a 2 by 2 quadratic matrix polynomial in the complex plane"></canvas>
+  <label for="eps">&epsilon; = <output id="epsv"></output></label>
+  <input id="eps" type="range" min="-2" max="-0.7" step="0.01" value="-1.3">
+  <p class="readout">&alpha;<sub>&epsilon;</sub> &asymp; <output id="alpha"></output></p>
+</figure>
+<script src="assets/pseudo.js"></script>
+</main>
+<footer>&copy; 2026 Gökay [Soyadı]</footer>
+</body>
+</html>
